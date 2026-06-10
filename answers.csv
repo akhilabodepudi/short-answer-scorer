@@ -1,0 +1,9 @@
+question,reference_answer,student_answer,human_score
+Q1,Photosynthesis is the process by which plants convert sunlight into chemical energy.,Plants use sunlight to make food in a process called photosynthesis.,9.0
+Q2,Water boils at 100 degrees Celsius under normal atmospheric pressure.,Boiling point of water is 100°C in usual pressure.,8.5
+Q3,The heart pumps blood throughout the human body.,Our heart circulates blood in the whole body.,9.0
+Q4,Mount Everest is the highest mountain on Earth.,Mount Everest is the tallest peak in the world.,8.0
+Q5,World War II ended in 1945.,The second world war was over in 1945.,9.0
+Q6,"Photosynthesis requires sunlight , water, and carbon dioxide.","To do photosynthesis, plants need CO2, sunlight, and water.", 8.5
+Q7,The moon orbits the Earth once every 27.3 days.,It takes about 27 days for the moon to revolve around the Earth.,8.0
+Q8,The Great Wall of China was built for protection against invasions.,It was made to guard China from enemies.,7.5

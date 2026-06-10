@@ -1,0 +1,4 @@
+Short Answer Scoring System
+
+Streamlit NLP app using Sentence-BERT to score student short answers
+by semantic similarity to reference answers, with batch evaluation support.
